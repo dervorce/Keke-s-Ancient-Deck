@@ -1,0 +1,17 @@
+{
+    "id": "KekeAncientDeck",
+    "name": "KekesAncientDeck",
+    "display_name": "Keke's Ancient Deck",
+    "author": [
+        "Dervorce",
+        "Keke_95"
+    ],
+    "description": "Adds the Ancient Deck Suggestion by user Keke_95",
+    "prefix": "Keke",
+    "main_file": "main.lua",
+    "priority": 0,
+    "badge_colour": "",
+    "badge_text_colour": "",
+    "version": "1.0.0",
+    "dependencies": []
+}
